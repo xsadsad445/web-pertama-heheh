@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Sekolah | Perguruan Al-Amjad</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #1b00eb;
+            --secondary-color: #35394f;
+            --accent-color: #f1c40f;
+            --text-light: #ecf0f1;
+            --text-dark: #2c3e50;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: #f9f9f9;
+        }
+
+        /* Header & Nav */
+        header {
+            background: white;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: var(--secondary-color);
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text-dark);
+            margin-left: 20px;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--secondary-color);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('bumi.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        /* Content Sections */
+        section {
+            padding: 4rem 10%;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .card {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            border-top: 5px solid var(--secondary-color);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 3rem;
+            position: relative;
+        }
+
+        h2::after {
+            content: '';
+            width: 50px;
+            height: 4px;
+            background: var(--accent-color);
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary-color);
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 2rem;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            header { flex-direction: column; }
+            nav { margin-top: 1rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">PERGURUAN ALAM JAD</div>
+        <nav>
+            <a href="#">Beranda</a>
+            <a href="#profil">Profil</a>
+            <a href="#visi-misi">Visi & Misi</a>
+            <a href="#kontak">Kontak</a>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h1>BELAJAR DENGAN AL-AMJAD</h1>
+        <p>Mencetak generasi cerdas, berakhlak mulia, dan peduli lingkungan.</p>
+    </div>
+
+    <section id="profil">
+        <div class="container">
+            <h2>Tentang Kami</h2>
+            <div class="grid">
+                <div>
+                    <p>Perguruan Alam Jad adalah institusi pendidikan yang berfokus pada pengembangan potensi siswa melalui pendekatan belajar bersama alam. Kami percaya bahwa pendidikan terbaik tidak hanya terjadi di dalam kelas, tetapi juga melalui interaksi langsung dengan lingkungan sekitar.</p>
+                </div>
+                <div>
+                    <img src="C:\Users\PC 1 Lab Komputer\Pictures\reimu.jfif" alt="Sekolah" style="width:100%; border-radius:10px;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="visi-misi" style="background-color: #f1f1f1;">
+        <div class="container">
+            <h2>Visi & Misi</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Visi</h3>
+                    <p>Menjadi pusat pendidikan unggulan yang melahirkan pemimpin masa depan berwawasan lingkungan dan global.</p>
+                </div>
+                <div class="card">
+                    <h3>Misi</h3>
+                    <ul>
+                        <li>Menyelenggarakan pembelajaran berbasis alam yang inovatif.</li>
+                        <li>Menanamkan nilai-nilai religius dan etika yang kuat.</li>
+                        <li>Mendorong kemandirian dan kreativitas siswa.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="kontak">
+        <div class="container" style="text-align: center;">
+            <h2>Hubungi Kami</h2>
+            <p>Alamat: Jl. Pendidikan Alam No. 123, Indonesia</p>
+            <p>Email: info@perguruanalamjad.sch.id</p>
+            <p>Telepon: meowmeowmeow</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Perguruan Alam Jad. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
